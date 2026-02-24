@@ -39,7 +39,7 @@ Once the user approves the outline, generate the standard skill structure.
 ### Validation
 After generating the skill files, you MUST run the validation script to ensure the `SKILL.md` structure is valid:
 ```bash
-node /Users/lance/Workspaces/enterprise-agent-skills/skills/create-skill/scripts/verify-structure.js <path-to-generated-skill-folder>
+node skills/create-skill/scripts/verify-structure.js <path-to-generated-skill-folder>
 ```
 If the validation script fails, you must attempt to fix the error in the generated files before notifying the user of completion.
 
