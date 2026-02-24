@@ -1,0 +1,9 @@
+{
+  "name": "@my-company/agent-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal AI Agent skills registry for enterprise",
+  "bin": {
+    "install-skill": "./bin/install-skill.js"
+  }
+}
