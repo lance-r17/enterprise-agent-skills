@@ -7,7 +7,6 @@ This is a sample project demonstrating how to host and distribute AI Agent skill
 Assuming this repository is hosted internally at `git@git.internal.com:my-company/agent-skills.git`, here are the different ways developers can install skills into their local projects:
 
 ### Available Skills
-*   `frontend-expert`: Guidelines and context for building React components with Tailwind CSS.
 *   `create-skill`: An interactive skill to help you rapidly scaffold and generate new agent skills in this repository.
 *   `hello-world`: Prints Hello World as ASCII art followed by operating system details.
 

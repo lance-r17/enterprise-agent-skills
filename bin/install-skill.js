@@ -7,7 +7,7 @@ const [, , command, skillName] = process.argv;
 
 if (command !== 'add' || !skillName) {
   console.error('\n❌ Usage: npx install-skill add <skill-name>\n');
-  console.error('Available skills: frontend-expert');
+  console.error('Available skills: create-skill, hello-world');
   process.exit(1);
 }
 
