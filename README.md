@@ -19,18 +19,18 @@ npx git+ssh://git@git.internal.com:my-company/agent-skills.git add <skill-name>
 
 *To test this locally in this exact folder, run:*
 ```bash
-npx ./ add frontend-expert
+npx ./ add hello-world
 ```
 
 ### Approach 2: Use npx degit (No CLI logic needed)
 If you don't want to maintain the `bin/install-skill.js` script, you can just use `degit` to pull the specific folder from Git.
 
 ```bash
-npx degit git.internal.com:my-company/agent-skills/skills/frontend-expert .agents/skills/frontend-expert
+npx degit git.internal.com:my-company/agent-skills/skills/hello-world .agents/skills/hello-world
 ```
 
 ### Approach 3: Git Submodules (Recommended for version locking)
-If developers want their `frontend-expert` skill to automatically get updates when the central team modifies this repository, they can add this whole repo as a submodule.
+If developers want their `hello-world` skill to automatically get updates when the central team modifies this repository, they can add this whole repo as a submodule.
 
 ```bash
 git submodule add git@git.internal.com:my-company/agent-skills.git .agents/enterprise-skills
@@ -40,5 +40,5 @@ git submodule add git@git.internal.com:my-company/agent-skills.git .agents/enter
 You can host the `install.sh` in this repo and have developers run:
 
 ```bash
-curl -s https://git.internal.com/raw/my-company/agent-skills/main/install.sh | bash -s frontend-expert
+curl -s https://git.internal.com/raw/my-company/agent-skills/main/install.sh | bash -s hello-world
 ```
